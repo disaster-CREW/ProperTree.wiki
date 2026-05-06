@@ -14,3 +14,10 @@ ProperTree.EXE is a **standalone distribution**. Unlike the standard version, Py
 ### 📋 Requirements
 *   **Operating System:** Windows 10 or Windows 11 (64-bit).
 *   **Dependencies:** None. Everything required to run the application is included in the installation folder.
+
+### 🛡️ Why does Windows flag the installer?
+Because this is a custom build, it is not "signed" with a paid Microsoft developer certificate. 
+
+**To continue:**
+1. Click **"More info"** on the blue SmartScreen window.
+2. Click **"Run anyway."**
