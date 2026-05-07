@@ -4,7 +4,7 @@ ProperTree.EXE is a **standalone distribution**. Unlike the standard version, Py
 
 ### 📥 Getting Started
 1. Navigate to the [Releases](https://github.com/disaster-CREW/ProperTree/releases) page.
-2. Download the latest `ProperTree_Setup_Disaster_Edition.exe`.
+2. Download the latest `ProperTree_Setup.exe`.
 3. Run the installer.
 
 ### 🛠️ Setup Options
